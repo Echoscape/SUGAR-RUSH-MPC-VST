@@ -1,0 +1,22 @@
+{
+  "id": "sugar-rush",
+  "name": "Sugar Rush",
+  "author": "ECHOSCAPE",
+  "repo": "Echoscape/SUGAR-RUSH-MPC-VST",
+  "kind": "effect",
+  "license": "MIT",
+  "summary": "One-click ear candy: 16 pre-automated, tempo-synced transition effects (tape stop, rise, fall, stutters, sweeps, crush, delay rise, rewind, whoosh) with a candy speed wheel.",
+  "screenshot": "https://raw.githubusercontent.com/Echoscape/SUGAR-RUSH-MPC-VST/main/docs/img/sugar-rush.png",
+  "style": "transition",
+  "tags": [
+    "transition",
+    "tape-stop",
+    "stutter",
+    "glitch",
+    "riser",
+    "filter-sweep",
+    "rewind",
+    "hyperpop"
+  ],
+  "homepage": "https://www.thumpermusic.us/"
+}
