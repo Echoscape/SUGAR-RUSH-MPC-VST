@@ -74,3 +74,10 @@ The VST3 wrapper is written against Steinberg's VST3 C API header (`vst3_c_api.h
 ## Licence
 
 See [LICENSE](LICENSE). Original concept art, drawn in code. Not affiliated with Mors Beats or Ear Candy, and doesn't use their artwork.
+
+## Support ECHOSCAPE
+
+If you enjoy this, you can support ECHOSCAPE and find more music and plugins here:
+
+- **Bandcamp:** [thumper1.bandcamp.com](https://thumper1.bandcamp.com/)
+- **Ko-fi:** [ko-fi.com/jamiestarrmusic](https://ko-fi.com/jamiestarrmusic)
